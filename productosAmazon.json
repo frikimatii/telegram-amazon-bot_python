@@ -101,85 +101,95 @@
     "url": "https://amzn.to/41vUdrq"
   },
   {
-  "categoria": "Tecnología",
-  "subcategoria": "Cargadores inalámbricos",
-  "nombre": "Acer Estación de Carga 7 en 1",
-  "precio": "$47.49",
-  "descripcion": "Carga rápida de hasta seis dispositivos a la vez con adaptador de 30W: iPhone, Apple Watch, AirPods, iPad y más.",
-  "imagen": "https://i.postimg.cc/3Jk4GG4F/71-MNJ1-CFo-ZL-AC-SX679.jpg",
-  "url": "https://amzn.to/3J9608N"
-},
-{
-  "categoria": "Tecnología",
-  "subcategoria": "Cargadores inalámbricos",
-  "nombre": "ESR Qi2 Estación de Carga 3 en 1",
-  "precio": "$29.99",
-  "descripcion": "Cargador MagSafe certificado Qi2 de 15W para iPhone, Apple Watch y AirPods. Carga rápida, segura y simultánea en un diseño compacto para hogar, oficina o viaje.",
-  "imagen": "https://i.postimg.cc/4xnDsJ0d/61-xn-Nbeyx-L-AC-SL1500.jpg",
-  "url": "https://amzn.to/3Hry1rL"
-},
-{
-  "categoria": "Tecnología",
-  "subcategoria": "Cargadores inalámbricos",
-  "nombre": "ESR Estación de Carga GaN 4 en 1 de 65W",
-  "precio": "$23.99",
-  "descripcion": "Cargador MagSafe GaN de 65W para iPhone, AirPods y más. Alimenta hasta 5 dispositivos con carga rápida, ideal para hogar, oficina o viajes.",
-  "imagen": "https://i.postimg.cc/Hk766jKQ/618-Zy-GR8q-BL-AC-SX679.jpg",
-  "url": "https://amzn.to/45GbCjJ"
-},{
-  "categoria": "Tecnología",
-  "subcategoria": "Cargadores inalámbricos",
-  "nombre": "ESR Qi2 Estación de Carga 3 en 1",
-  "precio": "$49.99",
-  "descripcion": "Cargador MagSafe Qi2 de 15W para iPhone, Apple Watch y AirPods. Carga rápida, segura y sin enredos, perfecta para escritorio o viajes.",
-  "imagen": "https://i.postimg.cc/C5Q4NVsP/612-Ta-Umk-YUL-AC-SL1500.jpg",
-  "url": "https://amzn.to/3Hf8Jgy"
-},
-{
-  "categoria": "Tecnología",
-  "subcategoria": "Cargadores inalámbricos",
-  "nombre": "UGREEN MagFlow Estación de Carga Inalámbrica 2 en 1",
-  "precio": "$23.99",
-  "descripcion": "Cargador inalámbrico magnético 2 en 1 compatible con MagSafe para iPhone y AirPods. Carga rápida de 7.5W y 5W simultánea, con soporte magnético firme y cable USB-C incluido.",
-  "imagen": "https://i.postimg.cc/C5Q4NVsP/612-Ta-Umk-YUL-AC-SL1500.jpg",
-  "url": "https://amzn.to/4m7E7gd"
-},
-{
-  "categoria": "Tecnología",
-  "subcategoria": "Cargadores inalámbricos",
-  "nombre": "JARGOU Estación de Carga Inalámbrica 3 en 1",
-  "precio": "$29.99",
-  "descripcion": "Todo en uno: carga rápida y sin cables para iPhone, Apple Watch y AirPods en un diseño elegante y compacto.",
-  "imagen": "https://i.postimg.cc/k5TR8vcw/71-Y8f-TBR-ZL-AC-SL1500.jpg",
-  "url": "https://amzn.to/46Ob78u"
-},{
-  "categoria": "Tecnología",
-  "subcategoria": "Cargadores inalámbricos",
-  "nombre": "Belkin MagSafe Soporte de Carga Inalámbrica 3 en 1",
-  "precio": "$74.99",
-  "descripcion": "Carga rápida y elegante para iPhone, Apple Watch y AirPods en un solo soporte MagSafe certificado Qi2.",
-  "imagen": "https://i.postimg.cc/K4h1FqGc/71f-UGh-NX7q-L-AC-SX679.jpg",
-  "url": "https://amzn.to/41sdn1l"
-},{
-  "categoria": "Tecnología",
-  "subcategoria": "Cargadores inalámbricos",
-  "nombre": "ZEEHOO Estación de Carga 3 en 1 Qi2",
-  "precio": "$45.59",
-  "descripcion": "Soporte magnético giratorio con carga rápida de 15W para iPhone, Apple Watch y AirPods. Diseño elegante y compatible con MagSafe.",
-  "imagen": "https://i.postimg.cc/KjqtZCcy/71-Y4-LSv-Jj-NL-AC-SX679.jpg",
-  "url": "https://amzn.to/41yJGf4"
-},
-{
-  "categoria": "Hogar",
-  "subcategoria": "Cargadores inalámbricos",
-  "nombre": "ZEEHOO Estación de Carga 3 en 1 Qi2",
-  "precio": "$45.59",
-  "descripcion": "Soporte magnético giratorio con carga rápida de 15W para iPhone, Apple Watch y AirPods. Diseño elegante y compatible con MagSafe.",
-  "imagen": "https://i.postimg.cc/KjqtZCcy/71-Y4-LSv-Jj-NL-AC-SX679.jpg",
-  "url": "https://amzn.to/41yJGf4"
-}
-
-
-
-
+    "categoria": "Tecnología",
+    "subcategoria": "Cargadores inalámbricos",
+    "nombre": "Acer Estación de Carga 7 en 1",
+    "precio": "$47.49",
+    "descripcion": "Carga rápida de hasta seis dispositivos a la vez con adaptador de 30W: iPhone, Apple Watch, AirPods, iPad y más.",
+    "imagen": "https://i.postimg.cc/3Jk4GG4F/71-MNJ1-CFo-ZL-AC-SX679.jpg",
+    "url": "https://amzn.to/3J9608N"
+  },
+  {
+    "categoria": "Tecnología",
+    "subcategoria": "Cargadores inalámbricos",
+    "nombre": "ESR Qi2 Estación de Carga 3 en 1",
+    "precio": "$29.99",
+    "descripcion": "Cargador MagSafe certificado Qi2 de 15W para iPhone, Apple Watch y AirPods. Carga rápida, segura y simultánea en un diseño compacto para hogar, oficina o viaje.",
+    "imagen": "https://i.postimg.cc/4xnDsJ0d/61-xn-Nbeyx-L-AC-SL1500.jpg",
+    "url": "https://amzn.to/3Hry1rL"
+  },
+  {
+    "categoria": "Tecnología",
+    "subcategoria": "Cargadores inalámbricos",
+    "nombre": "ESR Estación de Carga GaN 4 en 1 de 65W",
+    "precio": "$23.99",
+    "descripcion": "Cargador MagSafe GaN de 65W para iPhone, AirPods y más. Alimenta hasta 5 dispositivos con carga rápida, ideal para hogar, oficina o viajes.",
+    "imagen": "https://i.postimg.cc/Hk766jKQ/618-Zy-GR8q-BL-AC-SX679.jpg",
+    "url": "https://amzn.to/45GbCjJ"
+  },
+  {
+    "categoria": "Tecnología",
+    "subcategoria": "Cargadores inalámbricos",
+    "nombre": "ESR Qi2 Estación de Carga 3 en 1",
+    "precio": "$49.99",
+    "descripcion": "Cargador MagSafe Qi2 de 15W para iPhone, Apple Watch y AirPods. Carga rápida, segura y sin enredos, perfecta para escritorio o viajes.",
+    "imagen": "https://i.postimg.cc/C5Q4NVsP/612-Ta-Umk-YUL-AC-SL1500.jpg",
+    "url": "https://amzn.to/3Hf8Jgy"
+  },
+  {
+    "categoria": "Tecnología",
+    "subcategoria": "Cargadores inalámbricos",
+    "nombre": "UGREEN MagFlow Estación de Carga Inalámbrica 2 en 1",
+    "precio": "$23.99",
+    "descripcion": "Cargador inalámbrico magnético 2 en 1 compatible con MagSafe para iPhone y AirPods. Carga rápida de 7.5W y 5W simultánea, con soporte magnético firme y cable USB-C incluido.",
+    "imagen": "https://i.postimg.cc/C5Q4NVsP/612-Ta-Umk-YUL-AC-SL1500.jpg",
+    "url": "https://amzn.to/4m7E7gd"
+  },
+  {
+    "categoria": "Tecnología",
+    "subcategoria": "Cargadores inalámbricos",
+    "nombre": "JARGOU Estación de Carga Inalámbrica 3 en 1",
+    "precio": "$29.99",
+    "descripcion": "Todo en uno: carga rápida y sin cables para iPhone, Apple Watch y AirPods en un diseño elegante y compacto.",
+    "imagen": "https://i.postimg.cc/k5TR8vcw/71-Y8f-TBR-ZL-AC-SL1500.jpg",
+    "url": "https://amzn.to/46Ob78u"
+  },
+  {
+    "categoria": "Tecnología",
+    "subcategoria": "Cargadores inalámbricos",
+    "nombre": "Belkin MagSafe Soporte de Carga Inalámbrica 3 en 1",
+    "precio": "$74.99",
+    "descripcion": "Carga rápida y elegante para iPhone, Apple Watch y AirPods en un solo soporte MagSafe certificado Qi2.",
+    "imagen": "https://i.postimg.cc/K4h1FqGc/71f-UGh-NX7q-L-AC-SX679.jpg",
+    "url": "https://amzn.to/41sdn1l"
+  },
+  {
+    "categoria": "Tecnología",
+    "subcategoria": "Cargadores inalámbricos",
+    "nombre": "ZEEHOO Estación de Carga 3 en 1 Qi2",
+    "precio": "$45.59",
+    "descripcion": "Soporte magnético giratorio con carga rápida de 15W para iPhone, Apple Watch y AirPods. Diseño elegante y compatible con MagSafe.",
+    "imagen": "https://i.postimg.cc/KjqtZCcy/71-Y4-LSv-Jj-NL-AC-SX679.jpg",
+    "url": "https://amzn.to/41yJGf4"
+  },
+  {
+    "categoria": "Hogar",
+    "subcategoria": "Cargadores inalámbricos",
+    "nombre": "ZEEHOO Estación de Carga 3 en 1 Qi2",
+    "precio": "$45.59",
+    "descripcion": "Soporte magnético giratorio con carga rápida de 15W para iPhone, Apple Watch y AirPods. Diseño elegante y compatible con MagSafe.",
+    "imagen": "https://i.postimg.cc/KjqtZCcy/71-Y4-LSv-Jj-NL-AC-SX679.jpg",
+    "url": "https://amzn.to/41yJGf4"
+  },
+  {
+    "_id": { "$oid": "68a12b23824dbc20df9462ad" },
+    "nombre": "Dreo Ventilador de escritorio con control remoto - 11 pulgadas",
+    "categoria": "Hogar y Cocina",
+    "subcategoria": "Ventiladores / Climatización",
+    "precio": { "$numberDouble": "49.98" },
+    "descripcion": "Ventilador de escritorio Dreo de 11 pulgadas con potente flujo de aire de 60 pies. Incluye control remoto, inclinación ajustable, oscilación de 90° y temporizador. 4 velocidades y funcionamiento silencioso de 28 dB.",
+    "imagen": "https://i.postimg.cc/tCzdv3M4/71-Ddph-OQRVL-AC-SY879.jpg",
+    "URLproducto": "https://amzn.to/4fPNcI3",
+    "destacado": false
+  }
 ]
