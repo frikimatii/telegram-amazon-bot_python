@@ -1,0 +1,185 @@
+[
+  {
+    "categoria": "Tecnología",
+    "subcategoria": "Auriculares inalámbricos",
+    "nombre": "Monster N-Lite 211",
+    "precio": "$29.99",
+    "descripcion": "Auriculares Bluetooth 6.0 con sonido puro, cancelación de ruido y pantalla LED, resistentes al agua para deporte.",
+    "imagen": "https://i.postimg.cc/85vPZdGh/71j-MJi1jl-XL-AC-SX679.jpg",
+    "url": "https://amzn.to/4leZnPB"
+  },
+  {
+    "categoria": "Tecnología",
+    "subcategoria": "Auriculares inalámbricos",
+    "nombre": "PHILIPS TWS Bluetooth 5.3",
+    "precio": "$19.99",
+    "descripcion": "Auriculares TWS con micrófono AI, 15h de batería, sonido claro e impermeabilidad IPX4.",
+    "imagen": "https://i.postimg.cc/NF7Gcg5F/71-P8px-Tcy-GL-AC-SX679.jpg",
+    "url": "https://amzn.to/47nrBV9"
+  },
+  {
+    "categoria": "Tecnología",
+    "subcategoria": "Auriculares inalámbricos",
+    "nombre": "Monster Clarity 101 AirLinks",
+    "precio": "$19.99",
+    "descripcion": "Auriculares Bluetooth 5.0 con graves profundos, IPX5, micrófono y funda de carga para uso diario o deporte.",
+    "imagen": "https://i.postimg.cc/tgPLfB1C/61-Hh-063-Zf-L-AC-SL1200.jpg",
+    "url": "https://amzn.to/3HnGvA4"
+  },
+
+  {
+    "categoria": "Tecnología",
+    "subcategoria": "Auriculares inalámbricos",
+    "nombre": "Skullcandy Push Play Active",
+    "precio": "$37.99",
+    "descripcion": "Potencia tu día con 34h de música sin parar, ajuste seguro y resistencia al agua para seguir tu ritmo.",
+    "imagen": "https://i.postimg.cc/85Zwnvbz/71-LKfi-Zx-HJL-AC-SX679.jpg",
+    "url": "https://amzn.to/4mx9NLw"
+  },
+  {
+    "categoria": "Tecnología",
+    "subcategoria": "Auriculares inalámbricos",
+    "nombre": "Skullcandy Smokin' Buds",
+    "precio": "$19.99",
+    "descripcion": "20h de sonido puro y cómodo, con diseño sostenible y resistencia al agua para acompañarte en todo momento.",
+    "imagen": "https://i.postimg.cc/ncSrch39/51-Xf-ZPhwtr-L-AC-SX679.jpg",
+    "url": "https://amzn.to/4mtqeZf"
+  },
+  {
+    "categoria": "Tecnología",
+    "subcategoria": "Auriculares inalámbricos",
+    "nombre": "CHENSIVE Conducción Ósea Bluetooth 5.3",
+    "precio": "$19.98",
+    "descripcion": "Sonido nítido por conducción ósea, 10h de música y diseño abierto para entrenar con total libertad.",
+    "imagen": "https://i.postimg.cc/0Q9P0Ttq/71xk5-ISjq-AL-AC-SX679.jpg",
+    "url": "https://amzn.to/41rFFsW"
+  },
+  {
+    "categoria": "Tecnología",
+    "subcategoria": "Auriculares inalámbricos",
+    "nombre": "VNMN Conducción Ósea Bluetooth 5.3",
+    "precio": "$39.99",
+    "descripcion": "36h de sonido envolvente tipo concierto, diseño abierto e impermeable para entrenar sin límites.",
+    "imagen": "https://i.postimg.cc/Y98kndVL/81-M2llb-ZEi-L-AC-SL1500.jpg",
+    "url": "https://amzn.to/40V35qz"
+  },
+  {
+    "categoria": "Tecnología",
+    "subcategoria": "Auriculares inalámbricos",
+    "nombre": "TAGRY A12 Oreja Abierta",
+    "precio": "$49.99",
+    "descripcion": "40h de música y carga rápida en 5 min, diseño abierto e impermeable para entrenar sin pausas.",
+    "imagen": "https://i.postimg.cc/597b8kLZ/61q-U0if-LDg-L-AC-SX679.jpg",
+    "url": "https://amzn.to/40Y5Ebk"
+  },
+  {
+    "categoria": "Tecnología",
+    "subcategoria": "Auriculares inalámbricos",
+    "nombre": "Vodyfu 66H Clip Oreja Abierta",
+    "precio": "$29.99",
+    "descripcion": "66h de sonido claro con cancelación avanzada de ruido y diseño abierto para total comodidad.",
+    "imagen": "https://i.postimg.cc/C1ZT7wjX/71-Q7c6p-Juz-L-AC-SX679.jpg",
+    "url": "https://amzn.to/475JPKX"
+  },
+  {
+    "categoria": "Tecnología",
+    "subcategoria": "Auriculares inalámbricos",
+    "nombre": "Piluyaa M100 Oreja Abierta",
+    "precio": "$19.79",
+    "descripcion": "48h de batería, pantalla táctil LCD y sonido inmersivo con cancelación de ruido HD.",
+    "imagen": "https://i.postimg.cc/vZGJjrrW/61-N66-Bi-Me-L-AC-SX679.jpg",
+    "url": "https://amzn.to/45qmcdi"
+  },
+
+  {
+    "categoria": "Tecnología",
+    "subcategoria": "Cargadores inalámbricos",
+    "nombre": "Jeenek Estación 3 en 1 MagSafe",
+    "precio": "$25.99",
+    "descripcion": "Carga rápida y magnética para iPhone, Apple Watch y AirPods en un solo lugar.",
+    "imagen": "https://i.postimg.cc/sXJSnRsP/71-Hal-NSpqt-L-AC-SX679.jpg",
+    "url": "https://amzn.to/41vUdrq"
+  },
+  {
+  "categoria": "Tecnología",
+  "subcategoria": "Cargadores inalámbricos",
+  "nombre": "Acer Estación de Carga 7 en 1",
+  "precio": "$47.49",
+  "descripcion": "Carga rápida de hasta seis dispositivos a la vez con adaptador de 30W: iPhone, Apple Watch, AirPods, iPad y más.",
+  "imagen": "https://i.postimg.cc/3Jk4GG4F/71-MNJ1-CFo-ZL-AC-SX679.jpg",
+  "url": "https://amzn.to/3J9608N"
+},
+{
+  "categoria": "Tecnología",
+  "subcategoria": "Cargadores inalámbricos",
+  "nombre": "ESR Qi2 Estación de Carga 3 en 1",
+  "precio": "$29.99",
+  "descripcion": "Cargador MagSafe certificado Qi2 de 15W para iPhone, Apple Watch y AirPods. Carga rápida, segura y simultánea en un diseño compacto para hogar, oficina o viaje.",
+  "imagen": "https://i.postimg.cc/4xnDsJ0d/61-xn-Nbeyx-L-AC-SL1500.jpg",
+  "url": "https://amzn.to/3Hry1rL"
+},
+{
+  "categoria": "Tecnología",
+  "subcategoria": "Cargadores inalámbricos",
+  "nombre": "ESR Estación de Carga GaN 4 en 1 de 65W",
+  "precio": "$23.99",
+  "descripcion": "Cargador MagSafe GaN de 65W para iPhone, AirPods y más. Alimenta hasta 5 dispositivos con carga rápida, ideal para hogar, oficina o viajes.",
+  "imagen": "https://i.postimg.cc/Hk766jKQ/618-Zy-GR8q-BL-AC-SX679.jpg",
+  "url": "https://amzn.to/45GbCjJ"
+},{
+  "categoria": "Tecnología",
+  "subcategoria": "Cargadores inalámbricos",
+  "nombre": "ESR Qi2 Estación de Carga 3 en 1",
+  "precio": "$49.99",
+  "descripcion": "Cargador MagSafe Qi2 de 15W para iPhone, Apple Watch y AirPods. Carga rápida, segura y sin enredos, perfecta para escritorio o viajes.",
+  "imagen": "https://i.postimg.cc/C5Q4NVsP/612-Ta-Umk-YUL-AC-SL1500.jpg",
+  "url": "https://amzn.to/3Hf8Jgy"
+},
+{
+  "categoria": "Tecnología",
+  "subcategoria": "Cargadores inalámbricos",
+  "nombre": "UGREEN MagFlow Estación de Carga Inalámbrica 2 en 1",
+  "precio": "$23.99",
+  "descripcion": "Cargador inalámbrico magnético 2 en 1 compatible con MagSafe para iPhone y AirPods. Carga rápida de 7.5W y 5W simultánea, con soporte magnético firme y cable USB-C incluido.",
+  "imagen": "https://i.postimg.cc/C5Q4NVsP/612-Ta-Umk-YUL-AC-SL1500.jpg",
+  "url": "https://amzn.to/4m7E7gd"
+},
+{
+  "categoria": "Tecnología",
+  "subcategoria": "Cargadores inalámbricos",
+  "nombre": "JARGOU Estación de Carga Inalámbrica 3 en 1",
+  "precio": "$29.99",
+  "descripcion": "Todo en uno: carga rápida y sin cables para iPhone, Apple Watch y AirPods en un diseño elegante y compacto.",
+  "imagen": "https://i.postimg.cc/k5TR8vcw/71-Y8f-TBR-ZL-AC-SL1500.jpg",
+  "url": "https://amzn.to/46Ob78u"
+},{
+  "categoria": "Tecnología",
+  "subcategoria": "Cargadores inalámbricos",
+  "nombre": "Belkin MagSafe Soporte de Carga Inalámbrica 3 en 1",
+  "precio": "$74.99",
+  "descripcion": "Carga rápida y elegante para iPhone, Apple Watch y AirPods en un solo soporte MagSafe certificado Qi2.",
+  "imagen": "https://i.postimg.cc/K4h1FqGc/71f-UGh-NX7q-L-AC-SX679.jpg",
+  "url": "https://amzn.to/41sdn1l"
+},{
+  "categoria": "Tecnología",
+  "subcategoria": "Cargadores inalámbricos",
+  "nombre": "ZEEHOO Estación de Carga 3 en 1 Qi2",
+  "precio": "$45.59",
+  "descripcion": "Soporte magnético giratorio con carga rápida de 15W para iPhone, Apple Watch y AirPods. Diseño elegante y compatible con MagSafe.",
+  "imagen": "https://i.postimg.cc/KjqtZCcy/71-Y4-LSv-Jj-NL-AC-SX679.jpg",
+  "url": "https://amzn.to/41yJGf4"
+},
+{
+  "categoria": "Hogar",
+  "subcategoria": "Cargadores inalámbricos",
+  "nombre": "ZEEHOO Estación de Carga 3 en 1 Qi2",
+  "precio": "$45.59",
+  "descripcion": "Soporte magnético giratorio con carga rápida de 15W para iPhone, Apple Watch y AirPods. Diseño elegante y compatible con MagSafe.",
+  "imagen": "https://i.postimg.cc/KjqtZCcy/71-Y4-LSv-Jj-NL-AC-SX679.jpg",
+  "url": "https://amzn.to/41yJGf4"
+}
+
+
+
+
+]
